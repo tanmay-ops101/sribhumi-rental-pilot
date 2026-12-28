@@ -1,0 +1,153 @@
+[
+  {
+    "id": "item-001",
+    "name": "Maroon Embroidered Sherwani",
+    "category": "men",
+    "subcategory": "sherwani",
+    "size": "M, L, XL",
+    "dailyRent": 800,
+    "deposit": 1500,
+    "shopArea": "Station Road",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=500&fit=crop",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=500&fit=crop"
+    ],
+    "description": "Premium maroon sherwani with gold embroidery, perfect for weddings and formal events."
+  },
+  {
+    "id": "item-002",
+    "name": "Navy Blue Blazer",
+    "category": "men",
+    "subcategory": "blazer",
+    "size": "38, 40, 42",
+    "dailyRent": 500,
+    "deposit": 1000,
+    "shopArea": "College Road",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=500&fit=crop"
+    ],
+    "description": "Classic navy blue blazer, ideal for interviews, college fests, and formal occasions."
+  },
+  {
+    "id": "item-003",
+    "name": "Black Three-Piece Suit",
+    "category": "men",
+    "subcategory": "suit",
+    "size": "M, L, XL",
+    "dailyRent": 1200,
+    "deposit": 2000,
+    "shopArea": "Market Area",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=500&fit=crop"
+    ],
+    "description": "Elegant black three-piece suit with matching tie and pocket square."
+  },
+  {
+    "id": "item-004",
+    "name": "Red Lehenga with Gold Work",
+    "category": "women",
+    "subcategory": "lehenga",
+    "size": "M, L",
+    "dailyRent": 1000,
+    "deposit": 2000,
+    "shopArea": "Station Road",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=400&h=500&fit=crop"
+    ],
+    "description": "Stunning red lehenga with intricate gold embroidery, perfect for weddings and receptions."
+  },
+  {
+    "id": "item-005",
+    "name": "Banarasi Silk Saree",
+    "category": "women",
+    "subcategory": "saree",
+    "size": "Free Size",
+    "dailyRent": 600,
+    "deposit": 1200,
+    "shopArea": "College Road",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=400&h=500&fit=crop"
+    ],
+    "description": "Traditional Banarasi silk saree with beautiful border, suitable for pujas and festivals."
+  },
+  {
+    "id": "item-006",
+    "name": "Pink Anarkali Suit",
+    "category": "women",
+    "subcategory": "anarkali",
+    "size": "M, L, XL",
+    "dailyRent": 500,
+    "deposit": 1000,
+    "shopArea": "Market Area",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=400&h=500&fit=crop"
+    ],
+    "description": "Elegant pink anarkali suit with heavy embroidery, great for sangeet and mehendi."
+  },
+  {
+    "id": "item-007",
+    "name": "Gold Watch Set",
+    "category": "accessories",
+    "subcategory": "watch",
+    "size": "One Size",
+    "dailyRent": 200,
+    "deposit": 500,
+    "shopArea": "Station Road",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1524592094714-0f0654e91444?w=400&h=500&fit=crop"
+    ],
+    "description": "Elegant gold-toned watch set, perfect complement to formal wear."
+  },
+  {
+    "id": "item-008",
+    "name": "Clutch Bag Collection",
+    "category": "accessories",
+    "subcategory": "clutch",
+    "size": "One Size",
+    "dailyRent": 150,
+    "deposit": 300,
+    "shopArea": "College Road",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400&h=500&fit=crop"
+    ],
+    "description": "Designer clutch bag in multiple colors, adds elegance to any outfit."
+  },
+  {
+    "id": "item-009",
+    "name": "Superhero Costume - Complete Set",
+    "category": "costumes",
+    "subcategory": "superhero",
+    "size": "M, L, XL",
+    "dailyRent": 400,
+    "deposit": 800,
+    "shopArea": "Market Area",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1531259683007-016a7b628fc3?w=400&h=500&fit=crop"
+    ],
+    "description": "Complete superhero costume set including mask, cape, and bodysuit. Great for college fests and themed parties."
+  },
+  {
+    "id": "item-010",
+    "name": "Traditional Dance Costume",
+    "category": "costumes",
+    "subcategory": "dance",
+    "size": "M, L",
+    "dailyRent": 350,
+    "deposit": 700,
+    "shopArea": "Station Road",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1531259683007-016a7b628fc3?w=400&h=500&fit=crop"
+    ],
+    "description": "Colorful traditional dance costume with accessories, perfect for cultural events and performances."
+  }
+]
