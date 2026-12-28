@@ -1,7 +1,8 @@
 import fs from 'fs';
 import path from 'path';
 
-const DATA_DIR = path.join(__dirname, '../../data');
+// Use absolute path to data directory
+const DATA_DIR = path.resolve(__dirname, '../../../data');
 
 export interface Item {
   id: string;
